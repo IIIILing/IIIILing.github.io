@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>你的名字 · 个人主页</title>
-<meta name="description" content="电气工程、笔记，以及一些把复杂东西讲清楚的尝试。" />
+<title>刘云轩 · 个人主页</title>
+<meta name="description" content="浙江大学 · 电气工程及其自动化。课程实验、几个小项目，和一些整理过的笔记。" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="你的名字 · 个人主页" />
-<meta property="og:description" content="电气工程、笔记，以及一些把复杂东西讲清楚的尝试。" />
+<meta property="og:title" content="刘云轩 · 个人主页" />
+<meta property="og:description" content="浙江大学 · 电气工程及其自动化。课程实验、几个小项目，和一些整理过的笔记。" />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#FAF9F5" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#1C1B19" media="(prefers-color-scheme: dark)" />
@@ -20,7 +20,7 @@
     1. <title> 与 <meta description> 里的名字
     2. <section class="hero"> 里的名字、自我介绍、外链
     3. #now / #work / #writing / #about 里各自的列表项
-    4. #contact 与 <footer> 里的邮箱、署名
+    4. #contact 里的邮箱
   配色、字体都在 :root 里，改一个变量全站跟着变。
   ─────────────────────────────────────────────────────────────
 -->
@@ -168,27 +168,6 @@
     margin-top:34px;
     display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;
   }
-  .pill{
-    display:inline-flex;align-items:center;gap:9px;
-    padding:7px 15px 7px 12px;
-    border:1px solid var(--line-strong);
-    border-radius:999px;
-    font-size:13px;color:var(--ink-soft);
-    transition:border-color .3s var(--ease),background-color .3s var(--ease);
-  }
-  .pill:hover{border-color:var(--accent-bright);background:var(--accent-wash)}
-  .pulse{
-    width:7px;height:7px;border-radius:50%;
-    background:var(--accent-bright);
-    box-shadow:0 0 0 0 var(--accent-bright);
-    animation:pulse 2.6s var(--ease) infinite;
-  }
-  @keyframes pulse{
-    0%{box-shadow:0 0 0 0 rgba(217,119,87,.45)}
-    70%{box-shadow:0 0 0 7px rgba(217,119,87,0)}
-    100%{box-shadow:0 0 0 0 rgba(217,119,87,0)}
-  }
-
   .quiet{
     font-size:13.5px;color:var(--muted);
     display:inline-flex;align-items:center;gap:5px;
@@ -301,16 +280,7 @@
   .contact-note{margin:0 0 14px;color:var(--muted);font-size:14.5px}
   .contact-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px}
 
-  /* ── 页脚 ───────────────────────────────── */
-  .site-foot{padding-block:14px 60px}
-  .foot-inner{
-    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
-    gap:8px 24px;
-    padding-top:22px;border-top:1px solid var(--line);
-    font-size:12.5px;color:var(--faint);
-  }
-  .foot-inner a{transition:color .25s var(--ease)}
-  .foot-inner a:hover{color:var(--accent)}
+  main{padding-bottom:56px}
 
   /* 入场动画 */
   .reveal.in{
@@ -356,13 +326,14 @@
           <path d="M12 3.2v17.6M4.3 7.6l15.4 8.8M19.7 7.6L4.3 16.4"/>
         </g>
       </svg>
-      <span>你的名字</span>
+      <span>刘云轩</span>
     </a>
 
     <nav class="nav" aria-label="页面导航">
       <a href="#now">现在</a>
+      <a href="#want">想做</a>
       <a href="#work">项目</a>
-      <a href="#writing">写作</a>
+      <a href="#notes">笔记</a>
       <a href="#about">关于</a>
       <button class="theme" id="themeBtn" type="button" aria-label="切换深浅色模式" title="切换深浅色">
         <svg class="i-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
@@ -382,15 +353,13 @@
   <!-- 首屏 -->
   <section class="wrap hero">
     <p class="eyebrow"><span class="spark">✳</span> 个人主页 · 2026</p>
-    <h1>你好，我是<br /><span class="n">你的名字</span>。</h1>
-    <p class="lede">我在杭州读电气工程，白天和变换器、波形、示波器打交道；晚上把学到的东西整理成能反复看的笔记。</p>
-    <p class="lede">这里放我做过的事，和怎么找到我。</p>
+    <h1>你好，我是<br /><span class="n">刘云轩</span>。</h1>
+    <p class="lede">浙江大学，电气工程及其自动化。</p>
+    <p class="lede">这里放我做过的东西：几段课程和科研里的小项目、一些整理过的笔记，以及怎么找到我。</p>
 
     <div class="hero-links">
-      <a class="pill" href="mailto:hello@example.com"><span class="pulse" aria-hidden="true"></span>现在可以聊聊新项目</a>
-      <a class="quiet" href="mailto:hello@example.com">邮件<span class="arw">↗</span></a>
-      <a class="quiet" href="https://github.com/" target="_blank" rel="noopener">GitHub<span class="arw">↗</span></a>
-      <a class="quiet" href="https://space.bilibili.com/" target="_blank" rel="noopener">Bilibili<span class="arw">↗</span></a>
+      <a class="quiet" href="mailto:jimmyeastbook@gmail.com">邮件<span class="arw">↗</span></a>
+      <a class="quiet" href="https://github.com/IIIILing" target="_blank" rel="noopener">GitHub<span class="arw">↗</span></a>
     </div>
   </section>
 
@@ -403,16 +372,40 @@
     <div class="block-body">
       <ul class="stack">
         <li>
-          <strong>调一台三相 LLC 谐振变换器的轻载效率</strong>
-          <p>样机已经跑起来了，卡在死区时间和副边整流管的时序上。</p>
+          <strong>SRTP 小项目：整理具身安全方向的公开数据集</strong>
+          <p>还在起步，先把数据和标注格式弄清楚。</p>
         </li>
         <li>
-          <strong>把「电力电子技术」重写成能直接复习的笔记</strong>
-          <p>按章节拆成电路、波形、公式三块，配 Python 画的示意图。</p>
+          <strong>备考：数学、英语和 840 电路</strong>
+          <p>按周排计划，错的题、错的词各自单独记一份。</p>
         </li>
         <li>
-          <strong>每天 100 个考研单词，第 186 天</strong>
-          <p>每周日合一份两栏的复习册，错的词单独标出来。</p>
+          <strong>课程：电力电子、继电保护</strong>
+          <p>先把复习笔记按章补齐，实验报告用 Typst 排。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 想做的事 -->
+  <section class="wrap block reveal" id="want">
+    <div class="block-head">
+      <h2>想做的事</h2>
+      <span class="en">Want to</span>
+    </div>
+    <div class="block-body">
+      <ul class="stack">
+        <li>
+          <strong>备考 2027 年浙大电气工程专硕</strong>
+          <p>今年最要紧的一件事。</p>
+        </li>
+        <li>
+          <strong>把电力电子的复习笔记整理成一份能长期用的册子</strong>
+          <p>不想每学期再重写一遍。</p>
+        </li>
+        <li>
+          <strong>把 SRTP 的数据集整理完，写一份别人看得懂的说明</strong>
+          <p>数据从哪来、怎么标，都得写清楚。</p>
         </li>
       </ul>
     </div>
@@ -422,35 +415,21 @@
   <section class="wrap block reveal" id="work">
     <div class="block-head">
       <h2>项目</h2>
-      <span class="en">Selected work</span>
+      <span class="en">Projects</span>
     </div>
     <div class="block-body">
       <ul class="rows">
         <li>
-          <a class="row" href="#work">
-            <span class="row-title">三相 LLC 谐振变换器<span class="go">↗</span></span>
-            <span class="row-meta">课程设计 · 硬件 + 固件</span>
+          <a class="row" href="https://github.com/IIIILing/embodied-safety-dataset" target="_blank" rel="noopener">
+            <span class="row-title">具身安全数据集<span class="go">↗</span></span>
+            <span class="row-meta">embodied-safety-dataset · SRTP 项目</span>
             <span class="row-year">2026</span>
           </a>
         </li>
         <li>
-          <a class="row" href="#work">
-            <span class="row-title">反激电源环路补偿笔记<span class="go">↗</span></span>
-            <span class="row-meta">从零推导到实测伯德图</span>
-            <span class="row-year">2026</span>
-          </a>
-        </li>
-        <li>
-          <a class="row" href="#work">
-            <span class="row-title">波形脚本工具集<span class="go">↗</span></span>
-            <span class="row-meta">Python · 教案插图自动化</span>
-            <span class="row-year">2025</span>
-          </a>
-        </li>
-        <li>
-          <a class="row" href="#work">
-            <span class="row-title">复习册生成器<span class="go">↗</span></span>
-            <span class="row-meta">Markdown → LaTeX → PDF，两栏排版</span>
+          <a class="row" href="https://github.com/IIIILing/typst_report" target="_blank" rel="noopener">
+            <span class="row-title">电网络实验报告模板<span class="go">↗</span></span>
+            <span class="row-meta">typst_report · Typst</span>
             <span class="row-year">2025</span>
           </a>
         </li>
@@ -458,41 +437,37 @@
     </div>
   </section>
 
-  <!-- 写作 -->
-  <section class="wrap block reveal" id="writing">
+  <!-- 笔记 -->
+  <section class="wrap block reveal" id="notes">
     <div class="block-head">
-      <h2>写作</h2>
-      <span class="en">Writing</span>
+      <h2>笔记</h2>
+      <span class="en">Notes</span>
     </div>
     <div class="block-body">
       <ul class="rows">
         <li>
-          <a class="row" href="#writing">
-            <span class="row-title">为什么穿越频率处要留 45° 的相位余量</span>
-            <span class="row-meta">笔记</span>
-            <span class="row-year">2026-11-02</span>
-          </a>
+          <div class="row">
+            <span class="row-title">电力电子技术</span>
+            <span class="row-meta">按章整理：电路、波形、公式，配自己画的示意图</span>
+          </div>
         </li>
         <li>
-          <a class="row" href="#writing">
-            <span class="row-title">用一张图记住六种基本拓扑</span>
-            <span class="row-meta">笔记</span>
-            <span class="row-year">2026-10-18</span>
-          </a>
+          <div class="row">
+            <span class="row-title">840 电路</span>
+            <span class="row-meta">知识点汇总、速记手册、习题与真题</span>
+          </div>
         </li>
         <li>
-          <a class="row" href="#writing">
-            <span class="row-title">在 Obsidian 里，我怎么组织一门课</span>
-            <span class="row-meta">方法</span>
-            <span class="row-year">2026-09-30</span>
-          </a>
+          <div class="row">
+            <span class="row-title">考研数学</span>
+            <span class="row-meta">每日例题与错题，真题按专题归档</span>
+          </div>
         </li>
         <li>
-          <a class="row" href="#writing">
-            <span class="row-title">读论文的三个层次</span>
-            <span class="row-meta">随想</span>
-            <span class="row-year">2026-08-21</span>
-          </a>
+          <div class="row">
+            <span class="row-title">英语</span>
+            <span class="row-meta">单词每天默写，每周汇总成复习册；作文模板单独背</span>
+          </div>
         </li>
       </ul>
     </div>
@@ -506,17 +481,17 @@
     </div>
     <div class="block-body about">
       <p>
-        我关心的是「把复杂的东西讲清楚」—— 不管是给同学讲一道题，还是给一门课写一份能复习的笔记。
-        我相信好的排版和好的比喻一样，都是理解的一部分。
+        我在浙江大学读电气工程及其自动化，主要学电路、电机和电力电子。
+        习惯把课上的东西整理成能反复看的文档。
       </p>
       <p>
-        不写代码的时候在跑步、拆电源、以及琢磨怎么把一页 A4 塞进更多还不显得挤的东西。
+        内容更新不快，想起来才改。
       </p>
       <dl class="facts">
-        <div><dt>坐标</dt><dd>杭州 · 中国</dd></div>
-        <div><dt>专业</dt><dd>电气工程 · 电力电子</dd></div>
-        <div><dt>常用</dt><dd>Obsidian · LaTeX · Python</dd></div>
-        <div><dt>状态</dt><dd>在读，找实习</dd></div>
+        <div><dt>坐标</dt><dd>杭州</dd></div>
+        <div><dt>学校</dt><dd>浙江大学 · 电气工程及其自动化</dd></div>
+        <div><dt>常用</dt><dd>Typst · LaTeX · Python · Obsidian</dd></div>
+        <div><dt>在做</dt><dd>备考 2027 · SRTP 小项目</dd></div>
       </dl>
     </div>
   </section>
@@ -528,24 +503,16 @@
       <span class="en">Contact</span>
     </div>
     <div class="block-body">
-      <p class="contact-note">有想法、有题目、有 bug，都欢迎写信。一般两天内回。</p>
-      <a class="mail" href="mailto:hello@example.com">hello@example.com <span class="arw">↗</span></a>
+      <p class="contact-note">写信，或者在 GitHub 上提 issue。</p>
+      <a class="mail" href="mailto:jimmyeastbook@gmail.com">jimmyeastbook@gmail.com <span class="arw">↗</span></a>
       <div class="contact-links">
-        <a class="quiet" href="https://github.com/" target="_blank" rel="noopener">GitHub<span class="arw">↗</span></a>
-        <a class="quiet" href="https://space.bilibili.com/" target="_blank" rel="noopener">Bilibili<span class="arw">↗</span></a>
+        <a class="quiet" href="https://github.com/IIIILing" target="_blank" rel="noopener">GitHub<span class="arw">↗</span></a>
         <a class="quiet" href="#top">回到顶部<span class="arw">↑</span></a>
       </div>
     </div>
   </section>
 
 </main>
-
-<footer class="wrap site-foot">
-  <div class="foot-inner">
-    <span>© <span id="year">2026</span> 你的名字</span>
-    <span>单个 HTML 文件 · 没有框架 · 手写</span>
-  </div>
-</footer>
 
 <script>
 (function () {
