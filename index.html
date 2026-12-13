@@ -617,6 +617,13 @@
   revealInView();
   // 保险：首屏没被观察器命中时，1.2 秒后再补一次
   setTimeout(revealInView, 1200);
+  // 再保险：1.5 秒后一个都没显现，说明观察器没跑起来，直接全部显示
+  setTimeout(function () {
+    if (document.querySelectorAll(".reveal.in").length === 0) {
+      pending.forEach(function (el) { el.classList.add("in") });
+      pending.length = 0;
+    }
+  }, 1500);
 })();
 </script>
 </body>
